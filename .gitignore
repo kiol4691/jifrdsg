@@ -1,0 +1,9 @@
+```
+# Temporary and workspace files
+*.tmp
+*.temp
+*.log
+
+# Workspace-specific files
+verbalizable_representations_global_workspace.txt
+```
